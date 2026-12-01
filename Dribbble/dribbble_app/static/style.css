@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+}
+
+h1 {
+    color: #ea4c89;
+    text-align: center;
+    margin-top: 50px;
+}
+
+p {
+    text-align: center;
+    color: #555;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+h3 {
+    color: #ea4c89;
+}
+
+div {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+div {
+    max-width: 350px;
+    display: inline-block;
+    vertical-align: top;
+}
